@@ -186,3 +186,5 @@ License
 -------
 
 GNU Lesser General Public License v2 — see `fckeditor/license.txt`.
+
+**Official status:** Officially Deprecated for Exponential 6 (replaced by se7enxweb/exp_oe_tiptap).

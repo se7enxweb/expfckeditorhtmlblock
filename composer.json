@@ -15,6 +15,7 @@
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential": { "status": "deprecated", "replaced-by": "se7enxweb/exp_oe_tiptap" },
         "exponential-extension-name": "expfckeditorhtmlblock",
         "ezpublish-legacy-extension-name": "expfckeditorhtmlblock"
     }

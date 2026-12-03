@@ -2,7 +2,9 @@
 <software>
         <metadata>
             <name>Exponential FCKeditor HTML Block</name>
-            <version>1.4.1</version>
+            <version>1.4.2</version>
+            <status>deprecated</status>
+            <replaced_by>se7enxweb/exp_oe_tiptap</replaced_by>
             <copyright>Copyright (C) 1998 - 2026 7x</copyright>
             <license>GNU General Public License v2.0</license>
             <info_url>https://github.com/se7enxweb/expfckeditorhtmlblock</info_url>
